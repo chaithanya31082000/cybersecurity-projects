@@ -46,7 +46,24 @@ patterns that real SOC analysts look for daily.
 - Kali Linux + Ubuntu Server 24.04 — Lab environment
 
 ---
+### Project 3 — Password Hashing & Cracking with Hashcat
 
+**Status:** Completed — June 2026
+**File:** Project3_Password_Hashing_Cracking_Hashcat.pdf
+
+Built a two-machine attack/target lab (Kali Linux + Ubuntu Server) and used Hashcat
+to crack password hashes using four different techniques — dictionary, rule-based,
+mask/brute-force, and a real Linux system password pulled from /etc/shadow.
+Measured and compared cracking speeds across MD5 and SHA-512crypt (45,823 H/s vs.
+733 H/s, a ~62x difference), and discovered that Hashcat 7.1.2 doesn't yet support
+yescrypt, Ubuntu's modern default password hashing scheme.
+
+**Tools used**:
+- [Hashcat](https://hashcat.net/) — GPU/CPU-accelerated password recovery tool
+- [rockyou.txt](https://github.com/danielmiessler/SecLists) — 14.3M-entry breach wordlist
+- VirtualBox — Virtual machine platform
+- Kali Linux 2026.1 + Ubuntu Server 24.04.4 LTS — Lab environment
+---
 ## Skills Demonstrated
 
 - Threat Intelligence Analysis
